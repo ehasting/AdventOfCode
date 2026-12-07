@@ -1,8 +1,9 @@
 cmake_minimum_required(VERSION 3.26)
-project(Day2)
+project(Day2 LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 20)
-
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON) # Fail configuration if the compiler lacks C++23
+set(CMAKE_CXX_EXTENSIONS OFF)       # Use strict -std=c++23 instead of -std=gnu++23
 
 
 add_executable(Day2 main.cpp
